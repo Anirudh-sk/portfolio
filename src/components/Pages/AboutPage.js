@@ -118,35 +118,50 @@ const AboutPage = () => {
             About Me
           </Typography>
           <Divider classes={{ root: classes.divider }} />
-          
+
           <Box
             component="img"
             src={picture}
             alt="A picture of me"
             className={classes.picture}
           />
-          
+
           <Typography className={classes.bodyText}>
-  My name is <b>K Sai Anirudh</b><br /><br />
-  I’m a <b>Technical Product Manager</b> with a proven track record of leading <b>20+ products from 0-to-1</b> — driving every stage from initial idea to successful launch and scale. I’ve owned the full product lifecycle, including hiring, defining the product roadmap, managing client relationships, and overseeing on-time, high-quality delivery.<br /><br />
+            My name is <b>K Sai Anirudh</b>.<br /><br />
+            Technical Product Manager who builds products people love. <b>4+ years</b> leading
+            <b> 20+ projects</b> from concept to launch across fintech, healthcare, construction, edtech, sports, and chemical
+            industries. Hands-on technical background enables direct collaboration with engineering on architecture decisions
+            and complex implementations.<br /><br />
 
-  <b>What I bring:</b><br />
-  • <b>Full-cycle product leadership</b> — from user research and strategy to architecture decisions and go-to-market execution<br />
-  • <b>Multi-disciplinary team building</b> — recruiting, mentoring, and aligning engineering, design, and business teams<br />
-  • <b>Hands-on technical expertise</b> — able to dive deep with engineering teams and make informed trade-offs between speed, quality, and technical debt<br />
-  • <b>Stakeholder & client management</b> — balancing diverse priorities while ensuring products meet business goals and delight users<br /><br />
+            <b>Flagship work:</b><br />
+            • <b>Attendify (B2B SaaS)</b> — built from 0 to paying customers; scaled to <b>1,000+ users</b>,
+            <b> 99.07% crash-free sessions</b>, and a patent-pending, privacy-first backend; drove iterative development through
+            market research, user interviews, and customer validation.<br />
+            • <b>20+ client products</b> — delivered with <b>99.9% uptime</b> and <b>95%+ SEO performance</b> scores; managed cross-functional
+            teams of <b>2–20</b> while guiding technical architecture and contributing hands-on.<br /><br />
 
-  I thrive in high-stakes, fast-paced environments where clarity, adaptability, and execution make the difference. I excel at turning complex challenges into elegant, scalable solutions that deliver measurable business impact. Whether it’s building the right team, defining the strategy, or ensuring flawless delivery, I bring the vision and execution needed to turn great ideas into market-ready products.<br /><br />
+            <b>How I work:</b><br />
+            • Discovery to delivery — clarify requirements, frame problems, and prioritize ruthlessly<br />
+            • Data-driven execution — analytics, experimentation, KPI tracking, and iteration cadence<br />
+            • Cross-functional leadership — align engineering, design, GTM, and stakeholders for outcomes<br />
+            • Technical depth — pragmatic trade-offs across speed, quality, and technical debt<br />
+            • Stakeholder management — maintain alignment from execs to clients throughout the lifecycle<br /><br />
 
-  <Link
-    onClick={scrollToContact}
-    className={classes.link}
-    underline="none"
-  >
-    Let’s connect
-  </Link>
-  .
-</Typography>
+            <b>Selected wins:</b><br />
+            • Healthcare AI platform — HIPAA-compliant; processed <b>1M+ records</b> at <b>90% accuracy</b>,
+            <b> <5% false positives</b>, and <b>40% faster diagnostics</b><br />
+            • EdTech PWA and Sports app — shipped in 3 months; PWA <b>95% best practices</b>, sports app <b>98.7% crash-free</b><br />
+            • Trading automation — improved experimentation to reach <b>82% accuracy</b> and <b>100% work reduction</b><br />
+            • Fintech loan system — drove <b>85% prediction accuracy</b> and <b>40% faster</b> loan processing<br /><br />
+
+            I thrive in fast-moving, high-ambiguity environments where clarity and execution matter. If you’re looking to take a
+            product from 0 to 1 or scale a proven solution, I can help drive it end-to-end.<br /><br />
+
+            <Link onClick={scrollToContact} className={classes.link} underline="none">
+              Let’s connect
+            </Link>
+            .
+          </Typography>
 
         </Box>
       </Box>
