@@ -149,7 +149,7 @@ const AboutPage = () => {
 
             <b>Selected wins:</b><br />
             • Healthcare AI platform — HIPAA-compliant; processed <b>1M+ records</b> at <b>90% accuracy</b>,
-            <b> <5% false positives</b>, and <b>40% faster diagnostics</b><br />
+            <b> &lt;5% false positives</b>, and <b>40% faster diagnostics</b><br />
             • EdTech PWA and Sports app — shipped in 3 months; PWA <b>95% best practices</b>, sports app <b>98.7% crash-free</b><br />
             • Trading automation — improved experimentation to reach <b>82% accuracy</b> and <b>100% work reduction</b><br />
             • Fintech loan system — drove <b>85% prediction accuracy</b> and <b>40% faster</b> loan processing<br /><br />
