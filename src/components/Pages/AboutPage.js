@@ -128,8 +128,8 @@ const AboutPage = () => {
 
           <Typography className={classes.bodyText}>
             My name is <b>K Sai Anirudh</b>.<br /><br />
-            Technical Product Manager who builds products people love. <b>4+ years</b> leading
-            <b> 20+ projects</b> from concept to launch across fintech, healthcare, construction, edtech, sports, and chemical
+            Technical Product Manager who builds products people love. <b>5+ years</b> leading
+            <b> 25+ projects</b> from concept to launch across fintech, healthcare, construction, edtech, sports, and chemical
             industries. Hands-on technical background enables direct collaboration with engineering on architecture decisions
             and complex implementations.<br /><br />
 
@@ -137,7 +137,7 @@ const AboutPage = () => {
             • <b>Attendify (B2B SaaS)</b> — built from 0 to paying customers; scaled to <b>1,000+ users</b>,
             <b> 99.07% crash-free sessions</b>, and a patent-pending, privacy-first backend; drove iterative development through
             market research, user interviews, and customer validation.<br />
-            • <b>20+ client products</b> — delivered with <b>99.9% uptime</b> and <b>95%+ SEO performance</b> scores; managed cross-functional
+            • <b>25+ client products</b> — delivered with <b>99.9% uptime</b> and <b>95%+ SEO performance</b> scores; managed cross-functional
             teams of <b>2–20</b> while guiding technical architecture and contributing hands-on.<br /><br />
 
             <b>How I work:</b><br />
