@@ -21,9 +21,16 @@ const {
 } = Astro.props;
 // Google ignores this tag; a few smaller engines and tools still read it
 const keywords = [
+  // who
   "K Sai Anirudh", "Sai Anirudh", "K. Sai Anirudh", "Technical Product Manager", "AI Product Manager", "product management",
-  "0 to 1 products", "AI agents", "MCP servers", "LLM integration", "machine learning", "SEO expert",
-  "generative engine optimization", "answer engine optimization", "Aivirex", "AdTown", "Attendify",
+  // expertise
+  "AI expert", "GEO expert", "AEO expert", "generative engine optimization", "answer engine optimization",
+  "0 to 1 products", "AI agents", "MCP servers", "LLM integration", "machine learning",
+  // people looking for someone to run their product
+  "hire a product manager", "product manager for hire", "hire AI product manager", "product manager for startups",
+  "product management consultant", "manage my product", "MVP product manager",
+  // work
+  "Aivirex", "AdTown", "Attendify",
 ].join(", ");
 const site = Astro.site!;
 const url = new URL(Astro.url.pathname, site).href;
