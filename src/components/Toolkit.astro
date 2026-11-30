@@ -1,0 +1,156 @@
+---
+import Icon from "./Icon.astro";
+import skills from "../data/skills.json";
+import "../styles/toolkit.css";
+
+type Tool = { name: string; icon?: string; text?: string; color?: string };
+const known = [...skills.stack, ...skills.data, ...skills.tools, ...skills.aiTools, ...skills.mlTools] as Tool[];
+const ticker = skills.ticker.map((name) => known.find((t) => t.name === name)!);
+const walls = {
+  stack: skills.stack as Tool[],
+  data: skills.data as Tool[],
+  tools: skills.tools as Tool[],
+};
+// hub diagram: [label, x, y] on a 360 x 250 canvas, centre at 180,125
+const branches: [string, number, number][] = [
+  ["MCP", 66, 36], ["RAG", 294, 36], ["Tool calling", 66, 125],
+  ["Guardrails", 294, 125], ["LLM evaluation", 66, 214], ["Prompts", 294, 214],
+];
+---
+
+<section id="toolkit" data-shape="network" data-alpha="0.3" class="toolkit" data-theme="navy">
+  <div class="wrap">
+    <h2>AI product management skills and tools</h2>
+    <p class="lede">I work across product, AI agents, model evaluation and delivery. Here are the methods and tools I use.</p>
+  </div>
+
+  <div class="ticker tk-ticker" aria-hidden="true">
+    <div class="tk-row" data-ticker>
+      <div class="tk-track">
+        <ul>
+          {ticker.map((t) => (
+            <li><span class="tk-mark" style={t.color && `color:${t.color}`}><Icon name={t.icon!} size={28} /></span>{t.name}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <div class="tk-row tk-methods" data-ticker>
+      <div class="tk-track">
+        <ul>
+          {skills.methods.map((m) => (<li><Icon name={m.icon} size={26} />{m.name}</li>))}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap tk-grid">
+    <div class="tk-card tk-stack card-spot">
+      <h3>Tech stack</h3>
+      <ul class="tk-tiles">
+        {walls.stack.map((t) => (<li><Icon name={t.icon!} size={36} /><span>{t.name}</span></li>))}
+      </ul>
+    </div>
+
+    <div class="tk-card tk-ai card-spot">
+      <h3>AI agents and LLMs</h3>
+      <svg class="tk-hub" viewBox="0 0 360 250" role="img" aria-label="An agent connected to MCP, RAG, tool calling, guardrails, LLM evaluation and prompts">
+        {branches.map(([, x, y], i) => (
+          <>
+            <path class="wire" d={`M180 125 C ${(180 + x) / 2} 125, ${(180 + x) / 2} ${y}, ${x} ${y}`} />
+            <path class="pulse" style={`animation-delay:-${i * 0.45}s`} d={`M180 125 C ${(180 + x) / 2} 125, ${(180 + x) / 2} ${y}, ${x} ${y}`} pathLength="100" />
+          </>
+        ))}
+        {branches.map(([label, x, y]) => (
+          <g>
+            <rect x={x - 60} y={y - 18} width="120" height="36" rx="18" />
+            <text x={x} y={y + 5}>{label}</text>
+          </g>
+        ))}
+        <circle class="core" cx="180" cy="125" r="34" />
+        <text class="core-t" x="180" y="130">Agent</text>
+      </svg>
+      <ul class="tk-tiles tk-five">
+        {(skills.aiTools as Tool[]).map((t) => (<li><Icon name={t.icon!} size={30} /><span>{t.name}</span></li>))}
+      </ul>
+      <details>
+        <summary>All {skills.all.ai.length} skills<Icon name="ph:plus-bold" size={14} /></summary>
+        <ul class="tk-all">{skills.all.ai.map((s) => (<li>{s}</li>))}</ul>
+      </details>
+    </div>
+
+    <div class="tk-card tk-ml card-spot">
+      <h3>Machine learning</h3>
+      <ul class="tk-tiles">
+        {(skills.mlTools as Tool[]).map((t) => (<li><Icon name={t.icon!} size={36} /><span>{t.name}</span></li>))}
+      </ul>
+      <ul class="tk-kinds">
+        {skills.mlKinds.map((k) => (<li><Icon name={k.icon} size={30} /><span>{k.name}</span></li>))}
+      </ul>
+      <details>
+        <summary>All {skills.all.ml.length} skills<Icon name="ph:plus-bold" size={14} /></summary>
+        <ul class="tk-all">{skills.all.ml.map((s) => (<li>{s}</li>))}</ul>
+      </details>
+    </div>
+
+    <div class="tk-card tk-data card-spot">
+      <h3>Data and cloud</h3>
+      <ul class="tk-tiles">
+        {walls.data.map((t) => (<li><Icon name={t.icon!} size={36} /><span>{t.name}</span></li>))}
+      </ul>
+    </div>
+
+    <div class="tk-card tk-pm card-spot">
+      <h3>Product management</h3>
+      <ol class="tk-loop">
+        {skills.loop.map((s, i) => (<li style={`--i:${i}`}><b><Icon name={s.icon} size={22} /></b>{s.name}</li>))}
+      </ol>
+      <details>
+        <summary>All {skills.all.pm.length} skills<Icon name="ph:plus-bold" size={14} /></summary>
+        <ul class="tk-all">{skills.all.pm.map((s) => (<li>{s}</li>))}</ul>
+      </details>
+    </div>
+
+    <div class="tk-card tk-agile card-spot">
+      <h3>Agile delivery</h3>
+      <div class="tk-board" aria-hidden="true">
+        <div><b>Backlog</b><i>Tickets</i><i>Specs</i></div>
+        <div><b>Sprint</b><i class="gap"></i><i>KPIs</i></div>
+        <div><b>Done</b><i class="gap"></i><i>Risks</i></div>
+        <span class="mover"><Icon name="ph:kanban-duotone" size={16} />Story</span>
+      </div>
+      <details>
+        <summary>All {skills.all.agile.length} skills<Icon name="ph:plus-bold" size={14} /></summary>
+        <ul class="tk-all">{skills.all.agile.map((s) => (<li>{s}</li>))}</ul>
+      </details>
+    </div>
+
+    <div class="tk-card tk-research card-spot">
+      <h3>Research and search</h3>
+      <ul class="tk-search">
+        {skills.search.map((s) => (<li class={s.hot ? "hot" : undefined}><Icon name={s.icon} size={22} />{s.name}</li>))}
+      </ul>
+      <details>
+        <summary>All {skills.all.research.length} skills<Icon name="ph:plus-bold" size={14} /></summary>
+        <ul class="tk-all">{skills.all.research.map((s) => (<li>{s}</li>))}</ul>
+      </details>
+    </div>
+
+    <div class="tk-card tk-tools card-spot">
+      <h3>Tools</h3>
+      <ul class="tk-tiles">
+        {walls.tools.map((t) => (
+          <li>
+            {t.icon
+              ? <span class="tk-mark" style={t.color && `color:${t.color}`}><Icon name={t.icon} size={36} /></span>
+              : <b class="tk-text" aria-hidden="true">{t.text}</b>}
+            <span>{t.name}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  import "../scripts/ticker";
+</script>

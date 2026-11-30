@@ -1,0 +1,43 @@
+/* Background layer and pointer effects. Motion is deliberately NOT gated on
+   prefers-reduced-motion anywhere on this site: the owner wants it always on. */
+
+/* Layering: section backgrounds < particle canvas < section content.
+   Sections must stay unpositioned, otherwise their background covers the canvas. */
+#field{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main>section>*{position:relative;z-index:1}
+
+.veil{position:fixed;inset:0;z-index:0;pointer-events:none;mix-blend-mode:screen;
+  background:
+    radial-gradient(520px circle at var(--px,75%) var(--py,20%),rgba(255,94,78,.09),transparent 65%),
+    radial-gradient(120% 80% at 75% 20%,rgba(52,78,150,.22),transparent 60%),
+    radial-gradient(90% 70% at 0% 100%,rgba(44,66,130,.18),transparent 60%)}
+
+/* spotlight that follows the pointer across cards */
+.spot{--glow:255,94,78;--glow-a:.17}
+.spot:not(.folds){position:relative}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(var(--glow),var(--glow-a)),transparent 65%)}
+.spot:hover::after{opacity:1}
+.p-coral.spot{--glow:245,235,213;--glow-a:.34}
+.p-sand.spot,.folds.spot{--glow-a:.2}
+
+/* rolling digits */
+.slide-num{display:inline-flex}
+.digit{display:inline-block;height:1em;overflow:hidden;line-height:1}
+.digit>span{display:flex;flex-direction:column;transition:transform .5s var(--ease)}
+.digit>span>b{display:block;height:1em;font:inherit;line-height:1}
+.odo .digit,.odo .dot{height:.9em;line-height:.9}
+.odo .digit>span>b{height:.9em;line-height:.9}
+.island-num{align-items:center;line-height:1}
+
+/* scroll island */
+.island{height:40px;transition:height .5s cubic-bezier(.34,1.3,.5,1)}
+.island-chev{transition:transform .35s var(--ease)}
+.island.open .island-chev{transform:rotate(180deg)}
+.island:not(.open) .island-list{visibility:hidden}
+
+/* tabs with a sliding pill */
+.tabs{position:relative;width:max-content;max-width:100%}
+.tabs>.tab-pill{inset:6px auto 6px 0;transition:transform .45s cubic-bezier(.34,1.3,.5,1),width .45s cubic-bezier(.34,1.3,.5,1)}
+
+

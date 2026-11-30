@@ -1,0 +1,24 @@
+/* Sizing for Unbounded, which is very wide. Loaded last. */
+html:root :is(.giant,h2,h3,.portal p){font-weight:500;letter-spacing:-.03em}
+html:root .giant{font-size:min(6.2vw,13vh,6rem)}
+html:root .hello{font-size:clamp(1rem,min(1.7vw,3.4vh),1.5rem);max-width:48em}
+html:root main h2{font-size:clamp(1.8rem,3.8vw,3.4rem)}
+html:root main .panel h3{font-size:clamp(1.9rem,min(4vw,8.5vh),3.6rem)}
+html:root .contact h2{font-size:clamp(1.6rem,min(3.7vw,8vh),3.8rem)}
+html:root .portal p{font-size:clamp(1.8rem,5.4vw,4.6rem)}
+
+/* small interface text reads better in the body face */
+html:root :is(.demo,.demo .btn,.checks li,.folds figcaption){font-family:var(--body)}
+
+@media (max-width:560px){
+  /* the wide face would truncate section names and crowd the tabs */
+  html:root :is(.island-top,.tab){font-family:var(--body);font-weight:800}
+  html:root .name{font-size:.95rem}
+  html:root .hello{font-family:var(--body);font-weight:700;font-size:1.05rem;line-height:1.4;margin-bottom:14px}
+  html:root .portal p{max-width:8em;font-size:1.6rem}
+  html:root .giant{font-size:min(9.4vw,8vh)}
+  html:root main h2{font-size:1.6rem}
+  html:root .hero-links{gap:12px 18px}
+  html:root .hero-links .btn{padding:0 18px;font-size:.85rem}
+  html:root .hero-links .link{font-size:.85rem}
+}

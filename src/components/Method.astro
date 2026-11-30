@@ -1,0 +1,64 @@
+---
+import Icon from "./Icon.astro";
+import "../styles/method.css";
+---
+
+<section id="method" data-shape="wave" data-alpha="0.4" class="dial" data-theme="navy">
+  <div class="dial-pin">
+    <div class="wrap dial-grid">
+      <h2>How I take a product from 0 to 1</h2>
+      <div class="dial-num" aria-hidden="true"><span id="dialNum">0.00</span></div>
+      <ol class="steps" id="steps">
+        <li class="on">
+          <div class="step-head"><span class="step-ico"><Icon name="ph:magnifying-glass-duotone" size={30} /></span><h3>Research</h3></div>
+          <p>I run market research, competitor analysis and customer interviews until the real problem is clear.</p>
+          <div class="viz v-research" aria-hidden="true">
+            <div class="note"><Icon name="ph:user-circle-duotone" size={24} /><i></i><i></i><i></i></div>
+            <div class="note"><Icon name="ph:user-circle-duotone" size={24} /><i></i><i></i><i></i></div>
+            <div class="note"><Icon name="ph:user-circle-duotone" size={24} /><i></i><i></i><i></i></div>
+          </div>
+        </li>
+        <li>
+          <div class="step-head"><span class="step-ico"><Icon name="ph:map-trifold-duotone" size={30} /></span><h3>Define</h3></div>
+          <p>I set the roadmap, MVP scope and priorities, then write tickets and specs engineers can act on.</p>
+          <div class="viz v-define" aria-hidden="true">
+            <div><i></i><i></i></div>
+            <div><i></i><i></i></div>
+            <div><i></i><i></i></div>
+          </div>
+        </li>
+        <li>
+          <div class="step-head"><span class="step-ico"><Icon name="ph:hammer-duotone" size={30} /></span><h3>Build</h3></div>
+          <p>Sprints with engineers and designers. I join the architecture trade offs on RAG, MCP and agent guardrails.</p>
+          <div class="viz v-build" aria-hidden="true">
+            <div><i></i><i></i></div>
+            <div><i class="slot"></i><i></i></div>
+            <div><i class="slot"></i><i></i></div>
+            <span class="card"><Icon name="ph:code-bold" size={18} /></span>
+          </div>
+        </li>
+        <li>
+          <div class="step-head"><span class="step-ico"><Icon name="ph:rocket-launch-duotone" size={30} /></span><h3>Launch</h3></div>
+          <p>A phased rollout with analytics, plus search work so Google and AI assistants can find the product.</p>
+          <div class="viz v-launch" aria-hidden="true">
+            <i class="ring r3"></i><i class="ring r2"></i><i class="ring r1"></i>
+            <span class="core"><Icon name="ph:rocket-launch-fill" size={26} /></span>
+            <span class="sat s1"><Icon name="ph:chart-line-up-bold" size={18} /></span>
+            <span class="sat s2"><Icon name="ph:magnifying-glass-bold" size={18} /></span>
+            <span class="sat s3"><Icon name="ph:sparkle-fill" size={18} /></span>
+          </div>
+        </li>
+        <li>
+          <div class="step-head"><span class="step-ico"><Icon name="ph:arrows-clockwise-duotone" size={30} /></span><h3>Learn</h3></div>
+          <p>User feedback, A/B tests and KPIs decide what gets built next.</p>
+          <div class="viz v-learn" aria-hidden="true">
+            <div class="variant a"><b>A</b><i></i><i></i></div>
+            <span class="again"><Icon name="ph:arrows-clockwise-bold" size={34} /></span>
+            <div class="variant b"><b>B</b><i></i><i></i></div>
+          </div>
+        </li>
+      </ol>
+      <div class="dial-tabs" id="dialTabs"></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,128 @@
+---
+import work from "../data/work.json";
+import Icon from "./Icon.astro";
+
+const kinds: Record<string, [string, string]> = {
+  web: ["ph:globe-bold", "Website"],
+  ai: ["ph:brain-bold", "AI"],
+  zero: ["ph:rocket-launch-bold", "0 to 1"],
+  soft: ["ph:code-bold", "Software"],
+};
+const venn = [
+  // class, centre x, centre y, label x, label y, name, two things it covers
+  ["biz", 300, 200, 300, 100, "Business", "Market research", "Client ROI"],
+  ["tech", 200, 370, 142, 424, "Technology", "AI and LLMs", "Architecture"],
+  ["prod", 400, 370, 458, 424, "Product", "Roadmaps", "Launches"],
+] as const;
+const secrets = [
+  ["Client", "62%", "Nice try."],
+  ["Product", "84%", "Still no."],
+  ["What it does", "100%", "The NDA says no."],
+  ["My part", "48%", "Sign first."],
+];
+const totals = [
+  ["ph:package-bold", "25+", "products delivered"],
+  ["ph:magnifying-glass-bold", "95%+", "SEO scores"],
+  ["ph:pulse-bold", "99.9%", "uptime"],
+  ["ph:trend-up-bold", "4x to 10x", "client ROI"],
+];
+---
+
+<section id="more" data-shape="network" data-alpha="0.24" class="more" data-theme="navy">
+  <div class="wrap">
+    <h2>Other products and projects that I have managed</h2>
+    <div class="more-intro">
+      <p>Here are {work.length} company projects I worked on, in brief. Aivirex has the full story of each, plus AdTown, Attendify and DispatchIQ.</p>
+      <p><a class="link" href="https://aivirex.in/projects" target="_blank" rel="noopener">All Aivirex projects</a></p>
+    </div>
+    <div id="filter" class="work-filter"></div>
+    <p class="sr" aria-live="polite" id="projCount"></p>
+    <div data-nosnippet>
+      <ul class="projects" id="projects">
+        {work.map((p) => (
+          <li data-cat={p.cat}>
+            <div class="shot">
+              <img src={p.image} alt="" width="640" height="464" loading="lazy" decoding="async" />
+              <span class="kind"><Icon name={kinds[p.cat][0]} size={16} />{kinds[p.cat][1]}</span>
+              {p.screen && (<span class="secret">{p.secret && <Icon name="ph:lock-key-fill" size={14} />}{p.secret ? "Confidential, representative screen" : "Representative screen"}</span>)}
+            </div>
+            <div class="card-head">
+              <p class="pname">{p.name}</p>
+              {p.metric && (<p class="metric"><b>{p.metric[0]}</b> {p.metric[1]}</p>)}
+            </div>
+            <p class="what">{p.what}</p>
+            <div class="card-meta">
+              <p class="team"><Icon name="ph:users-bold" size={18} />Team of {p.team}</p>
+              <ul class="tech" aria-label="Built with">
+                {p.stack.map(([icon, label]) => (<li title={label}><Icon name={icon} size={18} /><span class="sr">{label}</span></li>))}
+              </ul>
+            </div>
+            <p class="plinks">{p.links.map((l) => (<a class="link" href={l.href} target="_blank" rel="noopener">{l.label}<span class="sr">{l.sr}</span></a>))}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <p class="more-actions"><button type="button" class="btn" id="showMore" aria-controls="projects" aria-expanded="false" hidden>Show all</button></p>
+
+    <div class="results">
+      <h3>How I work, and what it delivers</h3>
+      <div class="deliver">
+        <figure class="venn" id="venn">
+          <svg viewBox="20 20 560 530" role="img" aria-label="A Venn diagram of business, technology and product. I sit where all 3 overlap.">
+            {venn.map(([key, x, y]) => (<circle class={`ring ${key}`} cx={x} cy={y} r="170" />))}
+            {venn.map(([, , , x, y, name, first, second]) => (
+              <g class="label">
+                <text class="name" x={x} y={y}>{name}</text>
+                <text x={x} y={y + 32}>{first}</text>
+                <text x={x} y={y + 56}>{second}</text>
+              </g>
+            ))}
+            <g class="here">
+              <circle class="halo" cx="300" cy="313" r="46" />
+              <circle cx="300" cy="313" r="46" />
+              <text x="300" y="323">Me</text>
+            </g>
+          </svg>
+        </figure>
+        <div class="deliver-side">
+          <p class="say">I work where business, technology and product overlap.</p>
+          <ul class="totals">
+            {totals.map(([icon, value, label]) => (
+              <li class="card-spot"><Icon name={icon} size={24} /><b>{value}</b><span>{label}</span></li>
+            ))}
+          </ul>
+          <p class="basis">Overall figures from my work across fintech, healthcare, real estate, sports and marketing, as of November 2026.</p>
+        </div>
+      </div>
+
+      <div class="topsecret card-spot">
+        <div class="file" aria-hidden="true">
+          <span class="stamp">Top secret</span>
+          <dl>
+            {secrets.map(([label, width, quip]) => (
+              <div><dt>{label}</dt><dd><span class="redact" style={`--w:${width}`} data-quip={quip}></span></dd></div>
+            ))}
+          </dl>
+        </div>
+        <div class="secret-copy">
+          <Icon name="ph:lock-key-fill" size={30} />
+          <h4>Working on something top secret?</h4>
+          <p>Been there. I work on products under NDA, so I can't share them here.</p>
+          <p>Have one of your own? Sign an NDA with me and we can work on it together.</p>
+          <a class="btn" href="https://www.linkedin.com/in/sai-anirudh-415001168/" target="_blank" rel="noopener">Let's sign an NDA</a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // the three circles drift together the first time the diagram is on screen
+      const venn = document.getElementById("venn")!;
+      const seen = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        venn.classList.add("in");
+        seen.disconnect();
+      }, { threshold: 0.45 });
+      seen.observe(venn);
+    </script>
+  </div>
+</section>

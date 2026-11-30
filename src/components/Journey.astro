@@ -1,0 +1,147 @@
+---
+import Icon from "./Icon.astro";
+import "../styles/journey.css";
+
+// lane chart axis runs from the start of 2018 to the end of 2026
+const at = (year: number) => `${(((year - 2018) / 9) * 100).toFixed(2)}%`;
+const span = (from: number, to: number) => `left:${at(from)};width:${(((to - from) / 9) * 100).toFixed(2)}%`;
+const years = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+
+const talks = [
+  ["Introduction to Firebase", "Guest speaker, Anna University", "logos:firebase-icon"],
+  ["Navigating the hurdles in the startup journey", "Guest speaker, Chennai Institute of Technology", "ph:rocket-launch-duotone"],
+  ["Fundamentals of Java and object oriented programming", "Guest lecturer, SA Engineering College", "logos:java"],
+  ["Introduction to full stack development", "Guest lecturer, St. Joseph's College of Engineering", "ph:stack-duotone"],
+];
+const certificates = [
+  ["Certificate in Project Management", "Oxford Home Study College", "https://www.linkedin.com/in/sai-anirudh-415001168/details/certifications/", "/media/logo-ohsc.png"],
+  ["Brand Management: Aligning Business, Brand and Behaviour", "London Business School", "https://www.coursera.org/account/accomplishments/certificate/ZLP5KR76EJ6L", "simple-icons:coursera"],
+  ["Project Management 101: PMP Certification Training", "Simplilearn", "https://simpli-web.app.link/e/yEglEkieuOb", "ph:certificate-duotone"],
+  ["Technical Support Fundamentals", "Google", "https://www.coursera.org/account/accomplishments/certificate/RVYW8Z5NVCWL", "logos:google-icon"],
+];
+---
+
+<section id="journey" data-shape="wave" data-alpha="0.24" class="journey" data-theme="navy">
+  <div class="wrap">
+    <h2>Experience and education</h2>
+    <p class="lede">I co-founded Aivirex Innovations in July 2021. My BE and MTech are both from Chennai.</p>
+
+    <div class="lanes" id="jlanes" aria-hidden="true">
+      <div class="lane">
+        <b><Icon name="ph:graduation-cap-duotone" size={22} /><span>Study</span></b>
+        <div class="strip">
+          <i class="lbar be" style={span(2018, 2022)}>BE</i>
+          <i class="lbar mtech" style={span(2022, 2024)}>MTech</i>
+        </div>
+      </div>
+      <div class="lane">
+        <b><Icon name="ph:briefcase-duotone" size={22} /><span>Work</span></b>
+        <div class="strip"><i class="lbar work" style={span(2021.5, 2027)}>Aivirex</i></div>
+      </div>
+      <div class="lane">
+        <b><Icon name="ph:book-open-duotone" size={22} /><span>Papers</span></b>
+        <div class="strip">
+          <i class="lmark" style={span(2024, 2025)}>Springer</i>
+          <i class="lmark" style={span(2026, 2027)}>SSRN</i>
+        </div>
+      </div>
+      <div class="axis">
+        <div>{years.map((y) => (<span style={span(y, y + 1)}>'{String(y).slice(2)}</span>))}</div>
+      </div>
+    </div>
+
+    <div class="jgrid">
+      <p class="jyear" aria-hidden="true"><span id="jYear">2018</span></p>
+      <div class="jtrack"><span class="rail" aria-hidden="true"><i id="rail"></i></span>
+      <ol class="jlist" id="jlist">
+        <li data-year="2018">
+          <span class="node" aria-hidden="true"><Icon name="ph:graduation-cap-duotone" size={26} /></span>
+          <div class="entry">
+            <time>2018</time>
+            <h3>Started a BE in Computer Science</h3>
+            <p>BE Computer Science and Engineering, Chennai Institute of Technology, 2018 to 2022.</p>
+            <ul class="tags">
+              <li class="score">CGPA 8.2/10</li>
+              <li class="prize"><Icon name="ph:trophy-fill" size={18} />Second runner up, Smart India Hackathon (MHRD)</li>
+            </ul>
+          </div>
+        </li>
+        <li data-year="2019">
+          <span class="node" aria-hidden="true"><Icon name="ph:trophy-duotone" size={26} /></span>
+          <div class="entry">
+            <time>2019</time>
+            <h3>Runner up, Agni Hackathon</h3>
+            <p>During my BE at Chennai Institute of Technology.</p>
+          </div>
+        </li>
+        <li data-year="2021">
+          <span class="node node-logo" aria-hidden="true"></span>
+          <div class="entry">
+            <time>July 2021</time>
+            <h3>Co-founded Aivirex Innovations</h3>
+            <p>I'm its Technical Product Manager and Designated Partner.</p>
+          </div>
+        </li>
+        <li data-year="2022">
+          <span class="node" aria-hidden="true"><Icon name="ph:brain-duotone" size={26} /></span>
+          <div class="entry">
+            <time>2022</time>
+            <h3>Started an MTech in AI and Data Science</h3>
+            <p>MTech Information Technology (AI and Data Science), Anna University, 2022 to 2024.</p>
+            <ul class="tags"><li class="score">CGPA 8/10</li></ul>
+          </div>
+        </li>
+        <li data-year="2024">
+          <span class="node" aria-hidden="true"><Icon name="ph:leaf-duotone" size={26} /></span>
+          <div class="entry">
+            <time>2024</time>
+            <h3>Published with Springer</h3>
+            <p>My MTech project: plant recognition using CNN image recognition and NLP, built with TensorFlow and Flask.</p>
+            <ul class="tags" aria-hidden="true">
+              <li><Icon name="logos:tensorflow" size={18} />TensorFlow</li>
+              <li><span class="flask"><Icon name="simple-icons:flask" size={18} /></span>Flask</li>
+              <li><Icon name="ph:grid-nine-duotone" size={18} />CNN</li>
+              <li><Icon name="ph:chat-text-duotone" size={18} />NLP</li>
+            </ul>
+          </div>
+        </li>
+        <li data-year="2026">
+          <span class="node" aria-hidden="true"><Icon name="ph:chart-line-up-duotone" size={26} /></span>
+          <div class="entry">
+            <time>2026</time>
+            <h3>2 SSRN working papers</h3>
+            <p>Findings from my NIFTY 50 trading research.</p>
+          </div>
+        </li>
+      </ol></div>
+    </div>
+
+    <div class="talks">
+      <h3>Guest talks at colleges</h3>
+      <ul>
+        {talks.map(([title, where, icon]) => (
+          <li class="card-spot">
+            <span class="badge" aria-hidden="true"><Icon name={icon} size={30} /></span>
+            <b>{title}</b>
+            <span class="where"><Icon name="ph:microphone-stage-duotone" size={18} />{where}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="certs">
+      <h3>Certifications</h3>
+      <ul>
+        {certificates.map(([title, by, href, icon]) => (
+          <li class="card-spot">
+            <span class="badge" aria-hidden="true">{icon.startsWith("/") ? <img src={icon} alt="" width="96" height="96" loading="lazy" /> : <Icon name={icon} size={28} />}</span>
+            <span class="text">
+              <a href={href} target="_blank" rel="noopener">{title}</a>
+              <span>{by}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

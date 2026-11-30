@@ -1,0 +1,65 @@
+---
+import Icon from "./Icon.astro";
+
+const stats = [
+  ["ph:rocket-launch-bold", "25+", "projects across web, mobile and AI"],
+  ["ph:calendar-check-bold", "5+", "years, since July 2021"],
+  ["ph:users-three-bold", "2 to 20", "people in the teams I've led"],
+  ["ph:download-simple-bold", "1,200+", "downloads for Attendify"],
+  ["ph:trend-up-bold", "40%", "efficiency gain from AI solutions"],
+  ["ph:pulse-bold", "99.9%", "uptime on delivered platforms"],
+];
+const industries = [
+  ["ph:bank-bold", "Fintech"],
+  ["ph:heartbeat-bold", "Healthcare"],
+  ["ph:crane-bold", "Construction"],
+  ["ph:graduation-cap-bold", "Edtech"],
+  ["ph:soccer-ball-bold", "Sports"],
+  ["ph:flask-bold", "Chemicals"],
+  ["ph:chart-line-up-bold", "Capital markets"],
+];
+---
+
+<section id="about" data-shape="lens" data-alpha="0.28" class="about" data-theme="sand">
+  <div class="wrap about-grid">
+    <h2 class="about-h">Nice to meet you.</h2>
+
+    <aside class="me">
+      <div class="me-photo">
+        <img src="/media/anirudh.webp" srcset="/media/anirudh-480.webp 480w, /media/anirudh.webp 900w" sizes="(max-width: 900px) 460px, 36vw" alt="K Sai Anirudh at a technology expo, wearing an Aivirex shirt" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <p class="me-name">K Sai Anirudh</p>
+      <p class="me-role">Technical Product Manager and Designated Partner</p>
+      <p class="me-meta">
+        <a href="https://aivirex.in/" target="_blank" rel="noopener"><img src="/media/aivirex-logo.png" alt="Aivirex Innovations" width="228" height="90" loading="lazy" /></a>
+        <span><Icon name="ph:map-pin-fill" size={18} />Chennai, India</span>
+      </p>
+    </aside>
+
+    <div class="about-body">
+      <div class="letter">
+        <p>I'm Sai Anirudh. At Aivirex Innovations I take <mark>AI, SaaS and marketplace products</mark> from research to launch, and own the client lifecycle from discovery to delivery.</p>
+        <p>I'm hands on with machine learning, LLM integration, <mark>MCP servers and AI agents</mark>. I build custom agent skills and Claude Code plugins, guide technical architecture and keep the business goal in view.</p>
+      </div>
+
+      <ul class="stats">
+        {stats.map(([icon, value, label]) => (
+          <li class="card-spot">
+            <Icon name={icon} size={24} />
+            <b>{value}</b>
+            <span>{label}</span>
+          </li>
+        ))}
+      </ul>
+
+      <ul class="chips" aria-label="Industries">
+        {industries.map(([icon, label]) => (<li><Icon name={icon} size={18} />{label}</li>))}
+      </ul>
+
+      <p class="about-foot">
+        <a class="link" href="https://aivirex.in/" target="_blank" rel="noopener">Visit aivirex.in</a>
+        <span class="byline">Written by K Sai Anirudh. Updated November 2026.</span>
+      </p>
+    </div>
+  </div>
+</section>

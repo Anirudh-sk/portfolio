@@ -1,0 +1,9 @@
+---
+// A browser window holding a real screenshot of the live product.
+const { url, image, alt } = Astro.props;
+---
+
+<div class="frame">
+  <div class="frame-bar"><i></i><i></i><i></i><span>{url}</span></div>
+  <img src={`/media/${image}.webp`} alt={alt} width="960" height="600" loading="lazy" decoding="async" />
+</div>

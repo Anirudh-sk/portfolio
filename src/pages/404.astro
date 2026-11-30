@@ -1,0 +1,18 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Page not found, K Sai Anirudh" description="That page does not exist. Head back to the home page." noindex>
+  <main class="lost">
+    <p class="zero-mark" aria-hidden="true">0</p>
+    <h1>This page is still at 0.</h1>
+    <p>The address you followed does not exist.</p>
+    <p><a class="btn" href="/">Take me home</a></p>
+  </main>
+</Base>
+
+<style>
+  .lost{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:6px;padding:32px 20px;text-align:center}
+  .zero-mark{margin:0;font:700 clamp(7rem,30vw,16rem)/1 var(--display);color:var(--coral)}
+  h1{font-size:clamp(1.6rem,4vw,2.8rem);font-weight:500;color:var(--sand)}
+</style>

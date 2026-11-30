@@ -1,0 +1,118 @@
+{
+  "stack": [
+    { "name": "Python", "icon": "logos:python" },
+    { "name": "JavaScript", "icon": "logos:javascript" },
+    { "name": "TypeScript", "icon": "logos:typescript-icon" },
+    { "name": "SQL", "icon": "ph:database-duotone" },
+    { "name": "Dart", "icon": "logos:dart" },
+    { "name": "Go", "icon": "devicon:go" },
+    { "name": "C", "icon": "logos:c" },
+    { "name": "C++", "icon": "logos:c-plusplus" },
+    { "name": "React.js", "icon": "logos:react" },
+    { "name": "Next.js", "icon": "logos:nextjs-icon" },
+    { "name": "Astro", "icon": "devicon:astro" },
+    { "name": "HTML5", "icon": "logos:html-5" },
+    { "name": "CSS3", "icon": "logos:css-3" },
+    { "name": "Tailwind CSS", "icon": "devicon:tailwindcss" },
+    { "name": "Bootstrap", "icon": "logos:bootstrap" },
+    { "name": "Material UI", "icon": "logos:material-ui" },
+    { "name": "Node.js", "icon": "logos:nodejs-icon" },
+    { "name": "Express.js", "icon": "devicon:express" },
+    { "name": "REST APIs", "icon": "ph:plugs-connected-duotone" },
+    { "name": "Flask", "icon": "simple-icons:flask" },
+    { "name": "FastAPI", "icon": "logos:fastapi-icon" },
+    { "name": "Flutter", "icon": "devicon:flutter" },
+    { "name": "React Native", "icon": "logos:react" }
+  ],
+  "data": [
+    { "name": "MongoDB", "icon": "logos:mongodb-icon" },
+    { "name": "PostgreSQL", "icon": "logos:postgresql" },
+    { "name": "SQLite", "icon": "devicon:sqlite" },
+    { "name": "Firebase", "icon": "logos:firebase-icon" },
+    { "name": "Firestore", "icon": "logos:firebase-icon" },
+    { "name": "DynamoDB", "icon": "logos:aws-dynamodb" },
+    { "name": "pandas", "icon": "logos:pandas-icon" },
+    { "name": "AWS", "icon": "logos:aws" },
+    { "name": "GCP", "icon": "logos:google-cloud" },
+    { "name": "Docker", "icon": "logos:docker-icon" },
+    { "name": "Netlify", "icon": "logos:netlify-icon" },
+    { "name": "GitHub Actions", "icon": "logos:github-actions" }
+  ],
+  "tools": [
+    { "name": "Jira", "icon": "logos:jira" },
+    { "name": "Confluence", "icon": "logos:confluence" },
+    { "name": "Slack", "icon": "logos:slack-icon" },
+    { "name": "Postman", "icon": "logos:postman-icon" },
+    { "name": "Git", "icon": "logos:git-icon" },
+    { "name": "Google Analytics", "icon": "logos:google-analytics" },
+    { "name": "Microsoft Clarity", "text": "MC" },
+    { "name": "Power BI", "icon": "logos:microsoft-power-bi" },
+    { "name": "Playwright", "icon": "logos:playwright" },
+    { "name": "Mux", "text": "Mux" },
+    { "name": "Razorpay", "icon": "simple-icons:razorpay", "color": "#0c2451" },
+    { "name": "Stripe", "icon": "simple-icons:stripe", "color": "#635bff" }
+  ],
+  "aiTools": [
+    { "name": "OpenAI API", "icon": "logos:openai-icon" },
+    { "name": "Ollama", "icon": "simple-icons:ollama" },
+    { "name": "MCP", "icon": "logos:model-context-protocol-icon" },
+    { "name": "Claude Code", "icon": "logos:claude-icon" },
+    { "name": "Agents SDK", "icon": "logos:openai-icon" }
+  ],
+  "mlTools": [
+    { "name": "PyTorch", "icon": "logos:pytorch-icon" },
+    { "name": "TensorFlow", "icon": "logos:tensorflow" },
+    { "name": "Keras", "icon": "devicon:keras" },
+    { "name": "scikit-learn", "icon": "devicon:scikitlearn" },
+    { "name": "OpenCV", "icon": "logos:opencv" },
+    { "name": "Hugging Face", "icon": "logos:hugging-face-icon" }
+  ],
+  "mlKinds": [
+    { "name": "CNNs", "icon": "ph:grid-nine-duotone" },
+    { "name": "Transformers", "icon": "ph:intersect-three-duotone" },
+    { "name": "Gradient boosting", "icon": "ph:tree-structure-duotone" },
+    { "name": "Reinforcement learning", "icon": "ph:arrows-clockwise-duotone" },
+    { "name": "Computer vision", "icon": "ph:eye-duotone" },
+    { "name": "Time series", "icon": "ph:chart-line-up-duotone" }
+  ],
+  "loop": [
+    { "name": "User research", "icon": "ph:users-three-duotone" },
+    { "name": "Roadmap development", "icon": "ph:map-trifold-duotone" },
+    { "name": "MVP development", "icon": "ph:cube-duotone" },
+    { "name": "A/B testing", "icon": "ph:arrows-split-duotone" },
+    { "name": "Product market fit", "icon": "ph:target-duotone" }
+  ],
+  "search": [
+    { "name": "Market research", "icon": "ph:chart-pie-slice-duotone" },
+    { "name": "Competitive analysis", "icon": "ph:binoculars-duotone" },
+    { "name": "Customer interviews", "icon": "ph:chats-circle-duotone" },
+    { "name": "Funnel analysis", "icon": "ph:funnel-duotone" },
+    { "name": "Experiment design", "icon": "ph:flask-duotone" },
+    { "name": "Technical SEO", "icon": "ph:magnifying-glass-duotone" },
+    { "name": "GEO", "icon": "ph:sparkle-duotone", "hot": true },
+    { "name": "AEO", "icon": "ph:chat-text-duotone", "hot": true }
+  ],
+  "methods": [
+    { "name": "Roadmaps", "icon": "ph:map-trifold-duotone" },
+    { "name": "MCP servers", "icon": "ph:plugs-connected-duotone" },
+    { "name": "User research", "icon": "ph:users-three-duotone" },
+    { "name": "AI agents", "icon": "ph:robot-duotone" },
+    { "name": "MVPs", "icon": "ph:cube-duotone" },
+    { "name": "RAG", "icon": "ph:books-duotone" },
+    { "name": "Product market fit", "icon": "ph:target-duotone" },
+    { "name": "LLM evaluation", "icon": "ph:scales-duotone" },
+    { "name": "A/B testing", "icon": "ph:arrows-split-duotone" },
+    { "name": "Computer vision", "icon": "ph:eye-duotone" },
+    { "name": "Sprint planning", "icon": "ph:calendar-check-duotone" },
+    { "name": "GEO and AEO", "icon": "ph:sparkle-duotone" },
+    { "name": "Walk forward testing", "icon": "ph:fast-forward-duotone" }
+  ],
+  "ticker": ["Python", "TypeScript", "React.js", "Next.js", "Node.js", "FastAPI", "Flutter", "PyTorch", "TensorFlow", "OpenCV", "Hugging Face", "Claude Code", "Ollama", "MCP", "Firebase", "PostgreSQL", "MongoDB", "AWS", "GCP", "Docker", "Jira", "Stripe"],
+  "all": {
+    "pm": ["0 to 1", "product strategy", "roadmap development", "product lifecycle management", "MVP development", "user research", "product market fit", "feature prioritization", "cross functional leadership", "A/B testing"],
+    "ai": ["LLM integration", "retrieval augmented generation (RAG)", "OpenAI API", "Ollama", "OpenAI Agents SDK", "Model Context Protocol (MCP)", "agentic AI workflows", "tool calling", "agent guardrails", "prompt engineering", "LLM evaluation", "AI driven development", "Claude Code", "custom AI agent skills and plugins"],
+    "ml": ["Machine learning", "deep learning", "neural networks", "CNNs", "transformers", "GPT", "foundation models", "model fine tuning", "transfer learning", "reinforcement learning", "computer vision", "NLP", "ensemble models", "gradient boosting", "time series modeling", "model evaluation", "Monte Carlo testing", "walk forward and purged cross validation", "hyperparameter tuning", "PyTorch", "TensorFlow", "Keras", "scikit-learn", "OpenCV", "Hugging Face"],
+    "agile": ["Agile", "Scrum", "sprint planning", "backlog management", "ticket writing", "spec documentation", "KPI tracking", "stakeholder management and communication", "risk management"],
+    "research": ["Market research", "competitive analysis", "customer discovery", "customer interviews", "data driven decision making", "funnel analysis", "experiment design", "GEO (generative engine optimization)", "AEO (answer engine optimization)", "technical SEO"]
+  }
+}

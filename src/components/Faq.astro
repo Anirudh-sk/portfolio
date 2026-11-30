@@ -1,0 +1,27 @@
+---
+import Icon from "./Icon.astro";
+
+// Kept visible on purpose: no accordions, so the answers can be read and quoted.
+// The questions are in data/faqs.json, which also feeds the FAQPage structured data.
+import faqs from "../data/faqs.json";
+---
+
+<section id="faq" data-shape="network" data-alpha="0.22" class="faq" data-theme="navy">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <h2>Questions people ask</h2>
+      <div class="faq-ask">
+        <a class="btn" href="https://www.linkedin.com/in/sai-anirudh-415001168/" target="_blank" rel="noopener">Ask me on LinkedIn</a>
+      </div>
+    </div>
+    <div class="qa">
+      {faqs.map(({ icon, q, a }) => (
+        <div>
+          <span class="qa-ic"><Icon name={icon} size={24} /></span>
+          <h3>{q}</h3>
+          <p>{a}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import About from "../components/About.astro";
+import Method from "../components/Method.astro";
+import Products from "../components/Products.astro";
+import MoreWork from "../components/MoreWork.astro";
+import Writing from "../components/Writing.astro";
+import Toolkit from "../components/Toolkit.astro";
+import Journey from "../components/Journey.astro";
+import Faq from "../components/Faq.astro";
+import Contact from "../components/Contact.astro";
+---
+
+<Base>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+  <Header />
+  <main id="main">
+    <Hero />
+    <About />
+    <Method />
+    <Products />
+    <MoreWork />
+    <Writing />
+    <Toolkit />
+    <Journey />
+    <Faq />
+    <Contact />
+  </main>
+  <script>
+    import "../scripts/main";
+  </script>
+</Base>

@@ -1,0 +1,222 @@
+---
+import Icon from "./Icon.astro";
+import Facts from "./Facts.astro";
+import Frame from "./Frame.astro";
+
+const jumps = [
+  ["adtown", "AdTown", "logo-adtown"],
+  ["stewix", "Stewix", ""],
+  ["litmus", "Litmus", "logo-litmus"],
+  ["dfren", "Dfren Learn", "logo-dfren"],
+  ["dispatchiq", "DispatchIQ", "logo-dispatchiq"],
+  ["attendify", "Attendify", "logo-attendify"],
+];
+---
+
+<section id="work" data-shape="noise" data-alpha="0.34" class="reel" data-theme="navy">
+  <div class="reel-pin">
+    <div class="reel-track" id="track">
+
+      <div class="intro">
+        <h2>6 recent products that I have managed</h2>
+        <p>I ran product on all of them. Each one has a small demo, so go ahead, interact and play with it.</p>
+        <ul class="jump">
+          {jumps.map(([id, name, logo]) => (
+            <li>
+              <a href={`#${id}`}>
+                <span class="mark" aria-hidden="true">{logo ? <img src={`/media/${logo}.png`} alt="" width="96" height="96" loading="lazy" /> : "S"}</span>
+                {name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <article class="panel p-coral" id="adtown">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true"><img src="/media/logo-adtown.png" alt="" width="96" height="96" loading="lazy" /></span>AdTown</h3>
+          <p class="role">My own product, built in house at Aivirex</p>
+          <p class="say">A two sided ad space marketplace. I run product end to end, from research to delivery with developers.</p>
+          <Facts
+            points={[["ph:calendar-check-bold", "Direct booking"], ["ph:tag-bold", "Upfront prices"], ["ph:camera-bold", "Photo proof of display"], ["ph:chats-circle-bold", "Customer conversations"]]}
+            numbers={[["8,000+", "AI search citations"], ["#1", "on Google for its brand name, organic"]]}
+            stack={[["logos:nextjs-icon", "Next.js"], ["logos:firebase-icon", "Firebase"]]}
+          />
+          <p class="links"><a class="link" href="https://aivirex.in/projects/adtown" target="_blank" rel="noopener">Case study<span class="sr"> for AdTown</span> on Aivirex</a><a class="link" href="https://adtown.space/" target="_blank" rel="noopener">Visit adtown.space</a></p>
+        </div>
+        <div class="stage">
+          <Frame url="adtown.space" image="site-adtown" alt="AdTown home page" />
+          <div class="demo demo-ad">
+            <div class="city" role="group" aria-label="Pick an ad space">
+              <span class="road r1"></span><span class="road r2"></span><span class="road r3"></span>
+              <button class="pin" style="--x:18%;--y:26%" data-spot="Roadside billboard" aria-pressed="true"><Icon name="ph:signpost-fill" size={22} /></button>
+              <button class="pin" style="--x:64%;--y:18%" data-spot="Mall digital screen" aria-pressed="false"><Icon name="ph:monitor-fill" size={22} /></button>
+              <button class="pin" style="--x:42%;--y:62%" data-spot="Bus shelter panel" aria-pressed="false"><Icon name="ph:bus-fill" size={22} /></button>
+              <button class="pin" style="--x:80%;--y:62%" data-spot="Cafe wall frame" aria-pressed="false"><Icon name="ph:coffee-fill" size={22} /></button>
+            </div>
+            <div class="sheet" aria-live="polite">
+              <div><strong id="adName">Roadside billboard</strong><span id="adState">Price shown upfront</span></div>
+              <button class="btn btn-sm" id="adBook">Book this spot</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel p-deep" id="stewix">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true">S</span>Stewix</h3>
+          <p class="role">Workspace for freelancers and agency owners</p>
+          <p class="say">A CRM style workspace with AI built in. I planned it with engineers and Claude Code.</p>
+          <Facts
+            points={[["ph:plug-bold", "MCP server for agents"], ["ph:file-search-bold", "LLM document extraction"], ["ph:shield-check-bold", "Approval before changes"], ["ph:kanban-bold", "Planning and roadmap"]]}
+            numbers={[["46", "MCP tools"]]}
+            stack={[["logos:model-context-protocol-icon", "MCP"], ["logos:claude-icon", "Claude Code"]]}
+          />
+        </div>
+        <div class="stage plain">
+          <div class="demo demo-agent">
+            <div class="chat">
+              <p class="msg mine">Mark invoice 12 as paid</p>
+              <p class="msg bot">I found invoice 12. This changes a record, so I need your approval.</p>
+              <div class="approval" id="approval">
+                <p><span>Action</span> Update invoice status</p>
+                <p><span>Change</span> Unpaid to Paid</p>
+                <div class="approval-actions">
+                  <button class="btn btn-sm" data-approve="yes">Approve</button>
+                  <button class="btn btn-sm btn-line" data-approve="no">Not now</button>
+                </div>
+              </div>
+              <p class="msg bot result" id="agentResult" aria-live="polite" hidden></p>
+              <button class="replay" id="agentReplay" hidden>Run it again</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel p-coral" id="litmus">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true"><img src="/media/logo-litmus.png" alt="" width="96" height="96" loading="lazy" /></span>Litmus</h3>
+          <p class="role">AI search readiness tool</p>
+          <p class="say">Finds where a website is weak for AI search and helps fix it. I researched many sources to shape it.</p>
+          <ol class="flow">
+            <li><Icon name="ph:magnifying-glass-bold" size={26} />Find the weak spot</li>
+            <li><Icon name="ph:wrench-bold" size={26} />Fix it</li>
+            <li><Icon name="ph:paper-plane-tilt-bold" size={26} />Send the report</li>
+          </ol>
+          <Facts highlight={["ph:file-text-fill", "Reports that agencies and business owners can use in client proposals"]} />
+          <p class="links"><a class="link" href="https://litmus.aivirex.in/" target="_blank" rel="noopener">Visit Litmus</a></p>
+        </div>
+        <div class="stage">
+          <Frame url="litmus.aivirex.in" image="site-litmus" alt="Litmus home page" />
+          <div class="demo demo-scan">
+            <div class="page" id="scanPage">
+              <span class="ln w40 h"></span><span class="ln w90"></span><span class="ln w75"></span>
+              <span class="flag f1">Answer sits too low</span>
+              <span class="ln w60 h"></span><span class="ln w85"></span><span class="ln w95"></span><span class="ln w50"></span>
+              <span class="flag f2">No author or date</span>
+              <span class="ln w45 h"></span><span class="ln w80"></span><span class="ln w70"></span>
+              <i class="beam"></i>
+            </div>
+            <div class="sheet">
+              <div><strong>Sample page</strong><span id="scanState" aria-live="polite">Not scanned yet</span></div>
+              <button class="btn btn-sm" id="scanRun">Run scan</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel p-deep" id="dfren">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true"><img src="/media/logo-dfren.png" alt="" width="96" height="96" loading="lazy" /></span>Dfren Learn</h3>
+          <p class="role">Video course platform</p>
+          <p class="say">I planned the roadmap and shipped guest checkout with engineers and Claude Code.</p>
+          <Facts
+            points={[["ph:key-bold", "Signed, short lived playback"], ["ph:monitor-bold", "Stream limits"], ["ph:globe-bold", "Domain restriction"], ["ph:screencast-bold", "Blocked casting"]]}
+            highlight={["ph:fingerprint-bold", "An invisible per viewer watermark, built to trace a leaked frame to its buyer"]}
+            stack={[["logos:nextjs-icon", "Next.js"], ["logos:firebase-icon", "Firebase"], ["", "Mux"], ["simple-icons:razorpay", "Razorpay"]]}
+          />
+          <p class="links"><a class="link" href="https://learn.dfren.in/" target="_blank" rel="noopener">Visit learn.dfren.in</a></p>
+        </div>
+        <div class="stage">
+          <Frame url="learn.dfren.in" image="site-dfren" alt="Dfren Learn course page" />
+          <div class="demo demo-video">
+            <div class="screen" id="screen">
+              <div class="slide" aria-hidden="true"><span></span><span></span><span></span><i></i><i></i><i></i></div>
+              <span class="play" aria-hidden="true"></span>
+              <div class="trace" aria-hidden="true"><b>Buyer account found</b></div>
+              <span class="scrub" aria-hidden="true"><i></i></span>
+            </div>
+            <div class="sheet">
+              <div><strong>A frame shows up online</strong><span id="traceState" aria-live="polite">Source unknown</span></div>
+              <button class="btn btn-sm" id="traceRun">Trace the frame</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel p-sand" id="dispatchiq">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true"><img src="/media/logo-dispatchiq.png" alt="" width="96" height="96" loading="lazy" /></span>DispatchIQ</h3>
+          <p class="role">Aivirex client project</p>
+          <p class="say">An AI technician platform. I drove the roadmap, sprints and backend architecture.</p>
+          <Facts
+            points={[["ph:scan-bold", "Hazard detection from photos"], ["ph:users-bold", "Merit based matching"], ["ph:graduation-cap-bold", "Technician training"], ["ph:tree-structure-bold", "Backend architecture"]]}
+            numbers={[["3", "connected products, from 0 to 1"]]}
+          />
+          <p class="links"><a class="link" href="https://aivirex.in/projects/dispatchiq" target="_blank" rel="noopener">Case study<span class="sr"> for DispatchIQ</span> on Aivirex</a><a class="link" href="https://dispatchiq.ai/" target="_blank" rel="noopener">Visit dispatchiq.ai</a></p>
+        </div>
+        <div class="stage">
+          <Frame url="dispatchiq.ai" image="site-dispatchiq" alt="DispatchIQ home page" />
+          <div class="demo demo-dispatch">
+            <div class="photo" id="photo">
+              <span class="panel-box" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="wire" aria-hidden="true"></span>
+              <span class="bbox" aria-hidden="true"><b>Possible hazard</b><Icon name="ph:warning-fill" size={30} /></span>
+            </div>
+            <ol class="match" aria-label="Technician match, illustration">
+              <li style="--w:92%"><span>Technician A</span><i></i></li>
+              <li style="--w:74%"><span>Technician B</span><i></i></li>
+              <li style="--w:58%"><span>Technician C</span><i></i></li>
+            </ol>
+            <div class="sheet">
+              <div><strong>Job photo</strong><span id="photoState" aria-live="polite">Waiting for analysis</span></div>
+              <button class="btn btn-sm" id="photoRun">Analyze photo</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel p-coral" id="attendify">
+        <div class="copy">
+          <h3><span class="mark" aria-hidden="true"><img src="/media/logo-attendify.png" alt="" width="96" height="96" loading="lazy" /></span>Attendify</h3>
+          <p class="role">B2B SaaS membership app</p>
+          <p class="say">I led a team of 10 from discovery to paying customers, and checked product market fit with user interviews.</p>
+          <Facts
+            points={[["ph:list-checks-bold", "Backlog and releases"], ["ph:chats-circle-bold", "User interviews"], ["ph:arrows-clockwise-bold", "Agile sprints"], ["ph:lightning-bold", "Sub second performance"]]}
+            highlight={["ph:shield-check-fill", "Patent pending, privacy first backend architecture, which I designed"]}
+            numbers={[["1,200+", "downloads"], ["99.07%", "crash free sessions"], ["13m 36s", "average engagement"]]}
+          />
+          <p class="links"><a class="link" href="https://aivirex.in/projects/attendify" target="_blank" rel="noopener">Case study<span class="sr"> for Attendify</span> on Aivirex</a><a class="link" href="https://aivirex.in/attendify" target="_blank" rel="noopener">Visit Attendify</a></p>
+        </div>
+        <div class="stage">
+          <Frame url="aivirex.in/attendify" image="site-attendify" alt="Attendify product page" />
+          <div class="demo demo-att">
+            <div class="phone">
+              <div class="phone-top"><span>Morning batch</span><b id="attCount">2 of 3 in</b></div>
+              <ul>
+                <li class="in"><i></i>Member 1<em>In</em></li>
+                <li class="in"><i></i>Member 2<em>In</em></li>
+                <li id="attThird"><i></i>Member 3<em>Away</em></li>
+              </ul>
+              <div class="qr" id="attQr" aria-hidden="true"><span></span></div>
+              <button class="btn btn-sm" id="attScan">Scan to check in</button>
+              <p class="sr" aria-live="polite" id="attLive"></p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="reel-bar" aria-hidden="true"><i id="reelFill"></i></div>
+  </div>
+</section>

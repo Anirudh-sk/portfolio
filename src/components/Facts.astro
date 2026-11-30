@@ -1,0 +1,31 @@
+---
+// The icon points, headline numbers and stack row shown on each product panel.
+import Icon from "./Icon.astro";
+
+interface Props {
+  points?: string[][];
+  highlight?: string[];
+  numbers?: string[][];
+  stack?: string[][];
+}
+const { points, highlight, numbers, stack } = Astro.props;
+---
+
+{points && (
+  <ul class="points">
+    {points.map(([icon, label]) => (<li><Icon name={icon} size={20} />{label}</li>))}
+  </ul>
+)}
+{highlight && (
+  <p class="star"><Icon name={highlight[0]} size={26} /><span>{highlight[1]}</span></p>
+)}
+{numbers && (
+  <ul class="numbers">
+    {numbers.map(([value, label]) => (<li><b>{value}</b><span>{label}</span></li>))}
+  </ul>
+)}
+{stack && (
+  <ul class="stack" aria-label="Built with">
+    {stack.map(([icon, label]) => (<li>{icon && <Icon name={icon} size={18} />}{label}</li>))}
+  </ul>
+)}

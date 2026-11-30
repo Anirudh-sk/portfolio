@@ -1,0 +1,89 @@
+# K Sai Anirudh
+
+> K Sai Anirudh is a Technical Product Manager in Chennai, India, who takes products from 0 to 1, with 5+ years and 25+ projects across web, mobile and AI, and expertise in SEO, GEO and AEO.
+
+Also written as: Sai Anirudh, K. Sai Anirudh, Sai Anirudh K.
+
+Updated November 2026.
+
+## Role
+- Co-founder, Technical Product Manager and Designated Partner, Aivirex Innovations LLP, July 2021 to present
+- Leads teams of 2 to 20 in engineering, design and marketing
+- Hands on with machine learning, LLM integration, MCP servers, AI agents, custom agent skills and Claude Code plugins
+- Owns the client lifecycle from discovery to delivery and guides technical architecture
+
+## SEO, GEO and AEO
+- Expert in search engine optimization, generative engine optimization and answer engine optimization
+- Has brought organic visits to the websites of multiple brands
+- 8,000+ AI search citations for AdTown; 95%+ SEO scores across client projects; built Litmus, an AI search readiness tool
+
+## Products
+- AdTown: two sided ad space marketplace with direct booking, upfront prices and photo proof of display; 8,000+ AI search citations; ranks first on Google for its brand name (organic, as of November 2026)
+- Attendify: B2B SaaS membership app; 1,200+ downloads and paying customers; 99.07% crash free sessions; patent pending, privacy first backend architecture designed by Sai Anirudh
+- Stewix: CRM style workspace for freelancers and agency owners, with 46 MCP tools and approval before every change
+- Litmus: AI search readiness tool
+- Dfren Learn: video course platform with piracy protection
+- DispatchIQ: AI technician platform
+
+## Client work
+- Healthcare AI: HIPAA compliant predictive analytics on 1M+ records, 90% accuracy, under 5% false positives, 40% faster diagnostics
+- Loan approval: 85% prediction accuracy, 40% faster processing
+- Trading automation: 82% accuracy, 80% work reduction
+
+## Research and education
+- Research across financial markets, computer vision, natural language processing, large language models and AI search
+- [A one-line momentum rule as the benchmark for intelligent intraday trading systems](https://doi.org/10.2139/ssrn.7727020): SSRN working paper, 2026
+- [How Much of a Backtested Strategy's Profit Is Signal?](https://doi.org/10.2139/ssrn.7719778): SSRN working paper, 2026
+- [Automated Indigenous Plant Recognition and Medicinal Value Extraction System](https://link.springer.com/chapter/10.1007/978-3-031-69982-5_28): Springer, 2024
+- MTech Information Technology (AI and Data Science), Anna University, 2022 to 2024, CGPA 8/10
+- BE Computer Science and Engineering, Chennai Institute of Technology, 2018 to 2022, CGPA 8.2/10
+
+## Books
+- [Javascript for Babies](https://amzn.in/d/5yfHSrL)
+- [Ctrl + Shift + Frontend](https://amzn.in/d/g7gK6fJ), co-written with Hrithika R
+
+## Links
+- Full text for language models: https://portfolioanirudh.netlify.app/llms-full.txt
+- Resume: https://portfolioanirudh.netlify.app/resume.pdf
+- Books: https://booksbyanirudh.netlify.app/
+- Portfolio: https://portfolioanirudh.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/sai-anirudh-415001168/
+- GitHub: https://github.com/Anirudh-sk
+- ORCID: https://orcid.org/0009-0007-4531-2162
+
+## Other products and projects
+- Healthcare AI: Predictive analytics on 1M+ medical records. HIPAA compliant, under 5% false positives, 40% faster diagnostics. Team of 6. https://aivirex.in/projects/medicaldata
+- Techiegen: A learning web app that also ships on the Play Store. Team of 6. https://aivirex.in/projects/techiegen
+- Sports mobile app: One iOS and Android app for the sports industry, built in 3 months. Team of 7. https://aivirex.in/projects/hazlo
+- Loan approval: Machine learning for lending decisions, aligned to regulation. 40% faster processing. Team of 5. https://aivirex.in/projects/loan-approval-system
+- Temple billing: A desktop system that handles a temple's bills and tickets. Team of 5. https://aivirex.in/projects/temple-billing-system
+- Avittam Homes: A refreshed website for a real estate developer. Team of 2. https://aivirex.in/projects/avittam-homes
+- Trading automation: Rules and models that automate a client's trading. A/B tested, with 80% less manual work. Team of 6. https://aivirex.in/projects/stockmarket-automation
+- Chemical analysis: Computer vision that reads chemical levels from a photo. Team of 5. https://aivirex.in/projects/colorcoding-tool
+- No code analytics: Data analysis and model training without writing code. Team of 7. https://aivirex.in/projects/data-analysis-tool
+- Plant recognition: Identifies plant species from images and answers questions. Team of 8. https://aivirex.in/projects/plant-species-classification
+- KMJ & Co: Website and inquiry capture for a chartered accountancy firm. Team of 2. https://aivirex.in/projects/kmj-co
+- FlintM: A marketing agency website, with video work. Team of 2. https://aivirex.in/projects/flintm
+- The MUN Company: New site and brand for a Model United Nations organizer. Team of 2. https://aivirex.in/projects/mun-company
+- Myndz Badminton: A website for a badminton academy. Team of 2. https://aivirex.in/projects/myndz-badminton
+- TT Sports Academy: A rebuilt website for a multi sport academy. Team of 2. https://aivirex.in/projects/tt-sports-academy
+- Author storefront: A book site that sends readers to Amazon and Flipkart. Team of 2. https://aivirex.in/projects/author-portfolio
+
+## Questions people ask
+### What does K Sai Anirudh do?
+K Sai Anirudh is a co-founder, Technical Product Manager and Designated Partner at Aivirex Innovations LLP in Chennai, India. The job covers research, roadmaps, specs, sprints, launch and measurement for web, mobile and AI products. Sai Anirudh has led 25+ projects over 5+ years, with teams of 2 to 20.
+
+### Is Sai Anirudh an SEO, GEO and AEO expert?
+Yes. Sai Anirudh is an expert in SEO, GEO (generative engine optimization) and AEO (answer engine optimization). That work has brought organic visits to the websites of multiple brands. Results include 8,000+ AI search citations for AdTown and 95%+ SEO scores across client projects.
+
+### Which AI products has Sai Anirudh worked on?
+Sai Anirudh has managed Stewix, a workspace with 46 MCP tools; Litmus, an AI search readiness tool; and DispatchIQ, an AI technician platform. Client work at Aivirex includes healthcare analytics on 1M+ medical records, loan approval models, trading automation and computer vision for chemical analysis.
+
+### How technical is Sai Anirudh?
+Sai Anirudh is hands on with machine learning, LLM integration, RAG, MCP servers, custom agent skills and Claude Code plugins. The stack includes Python, TypeScript, SQL, React, Next.js and PyTorch. Sai Anirudh also built the backtesting pipeline for independent research on the NIFTY 50 stock index.
+
+### What did Sai Anirudh study?
+Sai Anirudh holds an MTech in Information Technology (AI and Data Science) from Anna University, 2022 to 2024, with a CGPA of 8/10. Before that came a BE in Computer Science and Engineering from Chennai Institute of Technology, 2018 to 2022, with a CGPA of 8.2/10.
+
+### Has Sai Anirudh published research or books?
+Yes. Research spans markets, computer vision and language models. Sai Anirudh has 2 SSRN working papers from 2026 on a one line momentum rule for intraday trading. A 2024 Springer chapter covers plant recognition. Sai Anirudh also wrote Javascript for Babies and co-wrote Ctrl + Shift + Frontend with Hrithika R.

@@ -1,0 +1,208 @@
+---
+import Icon from "./Icon.astro";
+import "../styles/writing.css";
+
+const fields = [
+  ["ph:chart-line-up-bold", "Financial markets"],
+  ["ph:eye-bold", "Computer vision"],
+  ["ph:chat-text-bold", "Natural language processing"],
+  ["ph:brain-bold", "Large language models"],
+  ["ph:magnifying-glass-bold", "AI search"],
+];
+const tools = [
+  ["logos:python", "Python"],
+  ["logos:pytorch-icon", "PyTorch"],
+  ["logos:tensorflow", "TensorFlow"],
+  ["devicon:keras", "Keras"],
+  ["devicon:scikitlearn", "scikit-learn"],
+  ["logos:opencv", "OpenCV"],
+  ["", "LightGBM"],
+  ["", "CatBoost"],
+];
+const techniques = [
+  ["Neural networks", [
+    ["ph:graph-duotone", "Deep neural networks"],
+    ["ph:grid-nine-duotone", "CNNs"],
+    ["ph:intersect-three-duotone", "Transformers"],
+    ["ph:arrow-counter-clockwise-duotone", "Backpropagation"],
+    ["ph:share-network-duotone", "Transfer learning"],
+    ["ph:sliders-horizontal-duotone", "Model fine tuning"],
+  ]],
+  ["Classic machine learning", [
+    ["ph:tree-structure-duotone", "Tree ensembles"],
+    ["ph:trend-up-duotone", "Gradient boosting"],
+    ["ph:stack-duotone", "Ensemble models"],
+    ["ph:arrows-clockwise-duotone", "Reinforcement learning"],
+    ["ph:chart-line-duotone", "Time series modeling"],
+    ["ph:dice-five-duotone", "Monte Carlo testing"],
+  ]],
+] as const;
+// each reel turns on its own, so the row keeps showing a new combination
+const reels = [
+  ["Data", ["Price series", "Plant images", "Web text", "Model weights"]],
+  ["Model", ["Deep neural network", "CNN", "Transformer", "Tree ensemble", "Gradient boosting", "RL agent"]],
+  ["Method", ["Feature engineering", "Labeling", "Hyperparameter tuning", "Experiment tracking"]],
+  ["Test", ["Cross validation", "Walk forward", "Leakage check", "Determinism"]],
+] as const;
+// counts reported in the public SSRN preprint 7719778
+const counts = [
+  ["667", "stored trial strategies"],
+  ["5,000", "random side runs as a baseline"],
+  ["13", "tests fixed before any run"],
+];
+const checks = ["Purged cross validation", "Walk forward runs", "Selection bias", "Lookahead", "Data leakage", "Determinism"];
+const papers = [
+  {
+    href: "https://doi.org/10.2139/ssrn.7727020",
+    title: "A one-line momentum rule as the benchmark for intelligent intraday trading systems: evidence from NIFTY 50",
+    venue: "SSRN working paper, 2026",
+  },
+  {
+    href: "https://doi.org/10.2139/ssrn.7719778",
+    title: "How Much of a Backtested Strategy's Profit Is Signal? A Robustness Battery on a One-Line Momentum Rule",
+    venue: "SSRN working paper, 2026",
+  },
+  {
+    href: "https://link.springer.com/chapter/10.1007/978-3-031-69982-5_28",
+    title: "Automated Indigenous Plant Recognition and Medicinal Value Extraction System",
+    venue: "Springer chapter, 2024",
+  },
+];
+---
+
+<section id="writing" data-shape="chart" data-alpha="0.42" class="writing" data-theme="sand">
+  <div class="wrap">
+    <h2>Research work done by me</h2>
+
+    <div class="lab">
+      <div class="lab-main">
+        <h3>Many fields, many combinations</h3>
+        <p>I've done research across several fields, from classic machine learning to deep neural networks. Change one piece, run it again, test it harder.</p>
+        <ul class="fields" aria-label="Research fields">
+          {fields.map(([icon, name]) => (<li><Icon name={icon} size={20} />{name}</li>))}
+        </ul>
+        {techniques.map(([group, items]) => (
+          <>
+            <h4>{group}</h4>
+            <ul class="methods">
+              {items.map(([icon, name]) => (<li><Icon name={icon} size={28} />{name}</li>))}
+            </ul>
+          </>
+        ))}
+
+        <p>I also ran a controlled study of LLM edits to model weights. The trading findings are published as 2 SSRN working papers.</p>
+      </div>
+
+      <div class="lab-side">
+        <div>
+          <h4>Permutations and combinations</h4>
+        <div class="mixer" id="mixer">
+          {reels.map(([label, items]) => (
+            <div class="reel-col">
+              <span class="reel-label">{label}</span>
+              <div class="reel-window">
+                <ul>{items.map((item) => (<li>{item}</li>))}</ul>
+              </div>
+            </div>
+          ))}
+        </div>
+        </div>
+        <div>
+          <h4>Tools</h4>
+        <ul class="kit-row">
+          {tools.map(([icon, name]) => (<li>{icon ? <Icon name={icon} size={30} /> : <b aria-hidden="true">{name.slice(0, 1)}</b>}<span>{name}</span></li>))}
+        </ul>
+        </div>
+        <div class="scale">
+          <p>The scale of just 1 paper</p>
+          <ul>
+            {counts.map(([value, label]) => (<li class="card-spot"><b>{value}</b><span>{label}</span></li>))}
+          </ul>
+        </div>
+        <figure class="folds card-spot" id="folds">
+          <p class="folds-title">Walk forward validation</p>
+          <div class="folds-grid" aria-hidden="true"></div>
+          <figcaption><span class="k train">Train</span><span class="k gap">Purge gap</span><span class="k test">Test</span><span class="time">Time<Icon name="ph:arrow-right-bold" size={14} /></span></figcaption>
+        </figure>
+        <div class="trust">
+          <p>A good result is easy to fake by accident. So I check for 6 things:</p>
+          <ul class="checks" id="checks">
+            {checks.map((c) => (<li><Icon name="ph:shield-check-fill" size={18} />{c}</li>))}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub">Read my papers</h3>
+    <ul class="paper-row">
+      {papers.map((p) => (
+        <li>
+          <a href={p.href} target="_blank" rel="noopener">
+            <span class="leaf">
+              <span class="leaf-venue">{p.venue}</span>
+              <span class="leaf-title">{p.title}</span>
+              <span class="leaf-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="leaf-read">Read my research<Icon name="ph:arrow-up-right-bold" size={18} /></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="books">
+      <h3 class="sub">2 books I've written</h3>
+      <div class="bk-stage">
+        <div class="bk">
+          <div class="vol vol-js" data-tilt>
+            <a href="https://amzn.in/d/5yfHSrL" target="_blank" rel="noopener">
+              <span class="box">
+                <span class="face back" aria-hidden="true"></span>
+                <span class="face pages" aria-hidden="true"></span>
+                <span class="face spine" aria-hidden="true"></span>
+                <span class="face front"><img src="/media/book-js.webp" alt="Javascript for Babies, front cover" width="640" height="640" loading="lazy" decoding="async" /></span>
+              </span>
+            </a>
+          </div>
+          <p class="bk-name">Javascript for Babies</p>
+          <p class="bk-note">Simple coding ideas and fun activities for young children.</p>
+          <a class="link" href="https://amzn.in/d/5yfHSrL" target="_blank" rel="noopener">Get it on Amazon<span class="sr">: Javascript for Babies</span></a>
+        </div>
+        <div class="bk">
+          <div class="vol vol-fe" data-tilt>
+            <a href="https://amzn.in/d/g7gK6fJ" target="_blank" rel="noopener">
+              <span class="box">
+                <span class="face back" aria-hidden="true"></span>
+                <span class="face pages" aria-hidden="true"></span>
+                <span class="face spine" aria-hidden="true"></span>
+                <span class="face front"><img src="/media/book-frontend.webp" alt="Ctrl + Shift + Frontend, front cover" width="520" height="830" loading="lazy" decoding="async" /></span>
+              </span>
+            </a>
+          </div>
+          <p class="bk-name">Ctrl + Shift + Frontend</p>
+          <p class="bk-note">A beginner's guide to frontend work, co-written with Hrithika R.</p>
+          <a class="link" href="https://amzn.in/d/g7gK6fJ" target="_blank" rel="noopener">Get it on Amazon<span class="sr">: Ctrl + Shift + Frontend</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // turn one reel at a time while the mixer is on screen
+    const mixer = document.getElementById("mixer")!;
+    const lists = Array.from(mixer.querySelectorAll("ul"));
+    let visible = false, turn = 0;
+    new IntersectionObserver(([entry]) => (visible = entry.isIntersecting)).observe(mixer);
+    setInterval(() => {
+      if (!visible || document.hidden) return;
+      const list = lists[turn++ % lists.length];
+      const first = list.firstElementChild as HTMLElement;
+      list.style.transition = "transform .5s cubic-bezier(.16,1,.3,1)";
+      list.style.transform = `translateY(-${first.offsetHeight}px)`;
+      setTimeout(() => {
+        list.style.transition = "none";
+        list.appendChild(first);
+        list.style.transform = "";
+      }, 520);
+    }, 700);
+  </script>
+</section>

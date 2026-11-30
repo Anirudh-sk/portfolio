@@ -1,0 +1,581 @@
+[
+  {
+    "cat": "ai",
+    "image": "/shots/medicaldata.webp",
+    "name": "Healthcare AI",
+    "what": "Predictive analytics on 1M+ medical records. HIPAA compliant, under 5% false positives, 40% faster diagnostics.",
+    "team": 6,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/medicaldata",
+        "label": "Case study",
+        "sr": " for Healthcare AI on Aivirex"
+      }
+    ],
+    "secret": true,
+    "screen": true,
+    "stack": [
+      [
+        "logos:python",
+        "Python"
+      ],
+      [
+        "logos:openai-icon",
+        "OpenAI"
+      ],
+      [
+        "devicon:scikitlearn",
+        "scikit-learn"
+      ],
+      [
+        "logos:pandas-icon",
+        "pandas"
+      ]
+    ],
+    "metric": [
+      "90%",
+      "accuracy"
+    ]
+  },
+  {
+    "cat": "zero",
+    "image": "/shots/techiegen.webp",
+    "name": "Techiegen",
+    "what": "A learning web app that also ships on the Play Store.",
+    "team": 6,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/techiegen",
+        "label": "Case study",
+        "sr": " for Techiegen on Aivirex"
+      },
+      {
+        "href": "https://techiegen.com/",
+        "label": "Live site",
+        "sr": " of Techiegen"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:react",
+        "React"
+      ],
+      [
+        "logos:firebase-icon",
+        "Firebase"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ]
+    ],
+    "metric": [
+      "95%",
+      "best practices"
+    ]
+  },
+  {
+    "cat": "zero",
+    "image": "/shots/hazlo.webp",
+    "name": "Sports mobile app",
+    "what": "One iOS and Android app for the sports industry, built in 3 months.",
+    "team": 7,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/hazlo",
+        "label": "Case study",
+        "sr": " for Sports mobile app on Aivirex"
+      }
+    ],
+    "secret": false,
+    "screen": true,
+    "stack": [
+      [
+        "logos:react",
+        "React"
+      ],
+      [
+        "logos:firebase-icon",
+        "Firebase"
+      ]
+    ],
+    "metric": [
+      "98.7%",
+      "crash free"
+    ]
+  },
+  {
+    "cat": "ai",
+    "image": "/shots/loan-approval-system.webp",
+    "name": "Loan approval",
+    "what": "Machine learning for lending decisions, aligned to regulation. 40% faster processing.",
+    "team": 5,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/loan-approval-system",
+        "label": "Case study",
+        "sr": " for Loan approval on Aivirex"
+      }
+    ],
+    "secret": true,
+    "screen": true,
+    "stack": [
+      [
+        "logos:python",
+        "Python"
+      ],
+      [
+        "devicon:scikitlearn",
+        "scikit-learn"
+      ],
+      [
+        "logos:pandas-icon",
+        "pandas"
+      ],
+      [
+        "simple-icons:flask",
+        "Flask"
+      ]
+    ],
+    "metric": [
+      "85%",
+      "accuracy"
+    ]
+  },
+  {
+    "cat": "soft",
+    "image": "/shots/temple-billing-system.webp",
+    "name": "Temple billing",
+    "what": "A desktop system that handles a temple's bills and tickets.",
+    "team": 5,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/temple-billing-system",
+        "label": "Case study",
+        "sr": " for Temple billing on Aivirex"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:tauri",
+        "Tauri"
+      ],
+      [
+        "logos:rust",
+        "Rust"
+      ],
+      [
+        "logos:firebase-icon",
+        "Firebase"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/avittam-homes.webp",
+    "name": "Avittam Homes",
+    "what": "A refreshed website for a real estate developer.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/avittam-homes",
+        "label": "Case study",
+        "sr": " for Avittam Homes on Aivirex"
+      },
+      {
+        "href": "https://avittamhomes.in/",
+        "label": "Live site",
+        "sr": " of Avittam Homes"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:html-5",
+        "HTML"
+      ],
+      [
+        "logos:css-3",
+        "CSS"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ],
+      [
+        "logos:php",
+        "PHP"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "ai",
+    "image": "/shots/stockmarket-automation.webp",
+    "name": "Trading automation",
+    "what": "Rules and models that automate a client's trading. A/B tested, with 80% less manual work.",
+    "team": 6,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/stockmarket-automation",
+        "label": "Case study",
+        "sr": " for Trading automation on Aivirex"
+      }
+    ],
+    "secret": true,
+    "screen": true,
+    "stack": [
+      [
+        "logos:python",
+        "Python"
+      ],
+      [
+        "logos:pandas-icon",
+        "pandas"
+      ],
+      [
+        "devicon:scikitlearn",
+        "scikit-learn"
+      ],
+      [
+        "simple-icons:flask",
+        "Flask"
+      ]
+    ],
+    "metric": [
+      "82%",
+      "accuracy"
+    ]
+  },
+  {
+    "cat": "soft",
+    "image": "/shots/colorcoding-tool.webp",
+    "name": "Chemical analysis",
+    "what": "Computer vision that reads chemical levels from a photo.",
+    "team": 5,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/colorcoding-tool",
+        "label": "Case study",
+        "sr": " for Chemical analysis on Aivirex"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:python",
+        "Python"
+      ],
+      [
+        "logos:opencv",
+        "OpenCV"
+      ],
+      [
+        "logos:tensorflow",
+        "TensorFlow"
+      ],
+      [
+        "simple-icons:flask",
+        "Flask"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "soft",
+    "image": "/shots/data-analysis-tool.webp",
+    "name": "No code analytics",
+    "what": "Data analysis and model training without writing code.",
+    "team": 7,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/data-analysis-tool",
+        "label": "Case study",
+        "sr": " for No code analytics on Aivirex"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:react",
+        "React"
+      ],
+      [
+        "logos:python",
+        "Python"
+      ],
+      [
+        "simple-icons:flask",
+        "Flask"
+      ],
+      [
+        "devicon:scikitlearn",
+        "scikit-learn"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "ai",
+    "image": "/shots/plant-species-classification.webp",
+    "name": "Plant recognition",
+    "what": "Identifies plant species from images and answers questions.",
+    "team": 8,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/plant-species-classification",
+        "label": "Case study",
+        "sr": " for Plant recognition on Aivirex"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:react",
+        "React"
+      ],
+      [
+        "simple-icons:flask",
+        "Flask"
+      ],
+      [
+        "logos:tensorflow",
+        "TensorFlow"
+      ],
+      [
+        "logos:openai-icon",
+        "OpenAI"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/kmj-co.webp",
+    "name": "KMJ & Co",
+    "what": "Website and inquiry capture for a chartered accountancy firm.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/kmj-co",
+        "label": "Case study",
+        "sr": " for KMJ & Co on Aivirex"
+      },
+      {
+        "href": "https://kmjco.in/",
+        "label": "Live site",
+        "sr": " of KMJ & Co"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:html-5",
+        "HTML"
+      ],
+      [
+        "logos:css-3",
+        "CSS"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/flintm.webp",
+    "name": "FlintM",
+    "what": "A marketing agency website, with video work.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/flintm",
+        "label": "Case study",
+        "sr": " for FlintM on Aivirex"
+      },
+      {
+        "href": "https://flintm.in/",
+        "label": "Live site",
+        "sr": " of FlintM"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:html-5",
+        "HTML"
+      ],
+      [
+        "logos:css-3",
+        "CSS"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ],
+      [
+        "logos:firebase-icon",
+        "Firebase"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/mun-company.webp",
+    "name": "The MUN Company",
+    "what": "New site and brand for a Model United Nations organizer.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/mun-company",
+        "label": "Case study",
+        "sr": " for The MUN Company on Aivirex"
+      },
+      {
+        "href": "https://themuncompany.com/",
+        "label": "Live site",
+        "sr": " of The MUN Company"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:wordpress-icon",
+        "WordPress"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/myndz-badminton.webp",
+    "name": "Myndz Badminton",
+    "what": "A website for a badminton academy.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/myndz-badminton",
+        "label": "Case study",
+        "sr": " for Myndz Badminton on Aivirex"
+      },
+      {
+        "href": "https://myndzbadminton.com/",
+        "label": "Live site",
+        "sr": " of Myndz Badminton"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:html-5",
+        "HTML"
+      ],
+      [
+        "logos:css-3",
+        "CSS"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ],
+      [
+        "logos:netlify-icon",
+        "Netlify"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/tt-sports-academy.webp",
+    "name": "TT Sports Academy",
+    "what": "A rebuilt website for a multi sport academy.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/tt-sports-academy",
+        "label": "Case study",
+        "sr": " for TT Sports Academy on Aivirex"
+      },
+      {
+        "href": "https://ttsportsacademy.in/",
+        "label": "Live site",
+        "sr": " of TT Sports Academy"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:html-5",
+        "HTML"
+      ],
+      [
+        "logos:css-3",
+        "CSS"
+      ],
+      [
+        "logos:javascript",
+        "JavaScript"
+      ],
+      [
+        "logos:netlify-icon",
+        "Netlify"
+      ]
+    ],
+    "metric": null
+  },
+  {
+    "cat": "web",
+    "image": "/shots/author-portfolio.webp",
+    "name": "Author storefront",
+    "what": "A book site that sends readers to Amazon and Flipkart.",
+    "team": 2,
+    "links": [
+      {
+        "href": "https://aivirex.in/projects/author-portfolio",
+        "label": "Case study",
+        "sr": " for Author storefront on Aivirex"
+      },
+      {
+        "href": "https://booksbyanirudh.netlify.app/",
+        "label": "Live site",
+        "sr": " of Author storefront"
+      }
+    ],
+    "secret": false,
+    "screen": false,
+    "stack": [
+      [
+        "logos:nextjs-icon",
+        "Next.js"
+      ],
+      [
+        "logos:tailwindcss-icon",
+        "Tailwind CSS"
+      ],
+      [
+        "logos:netlify-icon",
+        "Netlify"
+      ]
+    ],
+    "metric": null
+  }
+]
