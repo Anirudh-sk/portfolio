@@ -2,6 +2,12 @@
    on the page. Company projects are left out on purpose. */
 import faqs from "./faqs.json";
 
+export const profiles = [
+  "https://www.linkedin.com/in/sai-anirudh-415001168/",
+  "https://github.com/Anirudh-sk",
+  "https://orcid.org/0009-0007-4531-2162",
+];
+
 export function schema(site: URL, description: string) {
   const root = site.href;
   const at = (path: string) => new URL(path, site).href;
@@ -50,9 +56,7 @@ export function schema(site: URL, description: string) {
           "Machine learning", "Deep learning", "Search engine optimization", "Generative engine optimization", "Answer engine optimization",
         ],
         sameAs: [
-          "https://www.linkedin.com/in/sai-anirudh-415001168/",
-          "https://github.com/Anirudh-sk",
-          "https://orcid.org/0009-0007-4531-2162",
+          ...profiles,
           "https://booksbyanirudh.netlify.app/",
           "https://www.amazon.in/stores/author/B0DBZK1BNX/about",
         ],

@@ -7,7 +7,7 @@ import "../styles/visual.css";
 // preload the 2 font files every visitor needs, so headings do not swap late
 import displayFont from "@fontsource-variable/unbounded/files/unbounded-latin-wght-normal.woff2?url";
 import bodyFont from "@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url";
-import { schema } from "../data/schema";
+import { profiles, schema } from "../data/schema";
 
 interface Props {
   title?: string;
@@ -19,6 +19,12 @@ const {
   description = "K Sai Anirudh is a Technical Product Manager who takes products from 0 to 1: 25+ projects across web, mobile and AI, plus SEO, GEO and AEO.",
   noindex = false,
 } = Astro.props;
+// Google ignores this tag; a few smaller engines and tools still read it
+const keywords = [
+  "K Sai Anirudh", "Sai Anirudh", "K. Sai Anirudh", "Technical Product Manager", "AI Product Manager", "product management",
+  "0 to 1 products", "AI agents", "MCP servers", "LLM integration", "machine learning", "SEO expert",
+  "generative engine optimization", "answer engine optimization", "Aivirex", "AdTown", "Attendify",
+].join(", ");
 const site = Astro.site!;
 const url = new URL(Astro.url.pathname, site).href;
 const image = new URL("/og.png", site).href;
@@ -33,7 +39,10 @@ const imageAlt = "K Sai Anirudh, Technical Product Manager. I take products from
     <script is:inline>document.documentElement.classList.add("js");</script>
     <title>{title}</title>
     <meta name="description" content={description} />
+    {!noindex && (<meta name="keywords" content={keywords} />)}
     <meta name="author" content="K Sai Anirudh" />
+    <meta name="application-name" content="K Sai Anirudh" />
+    <meta name="apple-mobile-web-app-title" content="Sai Anirudh" />
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="theme-color" content="#111d3c" />
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
@@ -45,6 +54,7 @@ const imageAlt = "K Sai Anirudh, Technical Product Manager. I take products from
     {!noindex && (<link rel="canonical" href={url} />)}
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+    {profiles.map((href) => (<link rel="me" href={href} />))}
 
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="K Sai Anirudh" />
@@ -53,6 +63,7 @@ const imageAlt = "K Sai Anirudh, Technical Product Manager. I take products from
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
     <meta property="og:image" content={image} />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={imageAlt} />
